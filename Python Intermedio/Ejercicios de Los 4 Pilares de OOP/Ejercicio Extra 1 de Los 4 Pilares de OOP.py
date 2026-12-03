@@ -17,11 +17,11 @@ class Employee:
             raise ValueError("El salario no puede ser negativo")
         self._salary = value
     
-    def Promote(self,percent):
+    def promote(self,percent):
         self.salary += self.salary * percent 
         return percent
 
 employee = Employee("Kenneth",1000)
-employee.Promote(0.1)
+employee.promote(0.1)
 print(employee.salary)
         
